@@ -1,0 +1,45 @@
+.profile-page { padding: 28px; max-width: 640px; }
+
+.profile-loading {
+  display: flex; justify-content: center; align-items: center;
+  height: 100vh; color: var(--text-muted);
+}
+
+.profile-card { padding: 0; overflow: hidden; }
+.profile-cover {
+  height: 140px;
+  background: linear-gradient(135deg, var(--accent) 0%, #9b59b6 50%, #3498db 100%);
+  opacity: 0.6;
+}
+.profile-body { padding: 0 28px 28px; }
+
+.profile-avatar-wrap {
+  position: relative;
+  display: inline-block;
+  margin-top: -45px;
+  margin-bottom: 12px;
+}
+.profile-avatar {
+  border: 3px solid var(--bg-card);
+}
+.change-avatar {
+  position: absolute; bottom: 0; right: 0;
+  background: var(--accent); color: #fff;
+  border-radius: 50%; width: 26px; height: 26px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+}
+
+.profile-actions { display: flex; gap: 10px; margin-bottom: 20px; }
+
+.profile-info {}
+.profile-info h2 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+.profile-badges { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.admin-tag { background: rgba(245,158,11,0.15); color: var(--yellow); }
+.online-dot { font-size: 12px; color: var(--text-muted); }
+.profile-bio { font-size: 15px; color: var(--text-secondary); line-height: 1.65; margin-bottom: 10px; }
+.profile-email { font-size: 13px; color: var(--text-muted); margin-bottom: 4px; }
+.profile-joined { font-size: 13px; color: var(--text-muted); }
+
+.profile-edit { margin-top: 8px; }
+.profile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
